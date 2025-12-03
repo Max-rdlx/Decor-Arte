@@ -1,0 +1,267 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #000;  
+  color: #d4af37; /* dorado */
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #d4af37;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.sub {
+  color: #c9a239;
+  font-size: 1.1rem;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* Tarjetas */
+.card {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all .9s ease;
+}
+
+.card img {
+  width: 45%;
+  border-radius: 14px;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+/* Navegación */
+.nav {
+  background: #0a0a0a;
+  border-bottom: 1px solid rgba(212,175,55,0.06);
+  position: -webkit-sticky; /* Safari */
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  transition: transform .28s ease, box-shadow .28s ease;
+}
+.nav-inner{
+  max-width:1100px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 20px;
+}
+.brand{ color:#d4af37; text-decoration:none; font-weight:700; font-size:1.2rem}
+.nav-links{ list-style:none; display:flex; gap:18px; margin:0; padding:0}
+.nav-links a{ color:#e5c96c; text-decoration:none}
+.nav-checkbox{ display:none }
+.nav-toggle{ display:none; background:transparent; border:0; color:#d4af37; font-size:1.6rem; cursor:pointer}
+
+/* clase para ocultar el nav al hacer scroll hacia abajo */
+.nav--hidden{ transform: translateY(-110%); box-shadow: none }
+
+/* Hero */
+.hero{ background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('fts-vds/1.jpg') center/cover no-repeat; padding:80px 20px; color:#fff}
+.hero-inner{ max-width:1100px; margin:0 auto; text-align:left}
+.hero h1{ color:#fff; font-size:2.4rem; margin:0 0 12px}
+.hero .lead{ color:#f3e0b0; font-size:1.1rem; margin-bottom:18px}
+
+/* Contenedor y secciones */
+.container{ max-width:1100px; margin:30px auto; padding:0 20px}
+.intro{ margin-bottom:26px; color:#e9c977}
+
+.cards{ display:grid; grid-template-columns:1fr; gap:28px}
+.card{ align-items:stretch }
+.card img{ width:100%; height:260px; object-fit:cover}
+.card .info{ padding:18px}
+
+.btn{ display:inline-block }
+
+/* Contact y footer */
+.contact{ margin:36px 0; color:#e9c977 }
+.site-footer{ background:#070707; padding:18px 20px; color:#9a7b36}
+.footer-inner{ max-width:1100px; margin:0 auto}
+
+/* Mostrar animación (usa clase .show en script.js) */
+.hidden{ opacity:0; transform:translateY(30px); transition:all .8s ease}
+.show{ opacity:1; transform:none }
+
+@media (min-width:801px){
+  .cards{ grid-template-columns: 1fr 1fr; }
+  .card img{ height:220px }
+}
+
+@media (max-width:800px){
+  .nav-toggle{ display:inline-block }
+  /* En móvil el menú ahora se controla por checkbox (HTML) */
+  .nav-links{
+    display: none;
+    width: 100%;
+    background: #070707;
+    padding: 12px 20px;
+    gap: 12px;
+    flex-direction: column;
+    margin-top: 8px;
+  }
+  /* cuando el checkbox está marcado mostramos el menú */
+  .nav-checkbox:checked + .nav-toggle + .nav-links{ display:flex; flex-direction:column; width:100%; order:99 }
+
+  /* permitir que los elementos dentro de nav-inner se envuelvan para que el menú aparezca debajo */
+  .nav-inner{ flex-wrap:wrap }
+  .nav-links li{ padding:8px 0 }
+
+  /* cuando el nav está abierto aplica sombra y empuja contenido */
+  .nav.nav--open{ box-shadow: 0 6px 22px rgba(0,0,0,0.5) }
+
+  /* Ajustes de tarjetas en móvil */
+  .cards{ grid-template-columns: 1fr; }
+  .card img{ height:200px }
+}
+
+/* Info */
+.info h2 {
+  margin-top: 0;
+  font-size: 1.7rem;
+}
+
+.info p {
+  margin-bottom: 16px;
+  color: #e5c96c;
+  width: auto;
+  max-width: none;
+}
+
+/* Layout para páginas internas: columna de contenido + columna de imagen */
+.page-grid{ display:grid; grid-template-columns: 1fr 380px; gap:24px; align-items:start }
+.page-grid .aside-img{ width:100%; height:260px; object-fit:cover; border-radius:10px }
+.page-grid .content{ color:#f3e0b0 }
+
+@media (max-width:900px){
+  .page-grid{ grid-template-columns: 1fr }
+  .page-grid .aside-img{ height:220px }
+}
+
+/* Botón */
+.btn {
+  text-decoration: none;
+  padding: 10px 25px;
+  background: #d4af37;
+  color: #000;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: .3s ease;
+}
+
+.btn:hover {
+  background: #f3d57c;
+}
+
+/* Cambia el orden para el del centro */
+.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Animación al aparecer */
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 800px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card img {
+    width: 90%;
+  }
+}
+/* Sección de redes */
+.social-section {
+  text-align: center;
+  margin: 60px auto;
+  padding: 40px 20px;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.social-title {
+  font-size: 2rem;
+  color: #d4af37;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.social-text {
+  color: #e5c96c;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.social-btn {
+  padding: 12px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: 0.3s ease;
+  color: #000;
+}
+
+/* WhatsApp */
+.whatsapp {
+  background: #25D366;
+}
+.whatsapp:hover {
+  background: #32e374;
+}
+
+/* TikTok */
+.tiktok {
+  background: #ff0050;
+}
+.tiktok:hover {
+  background: #ff2a70;
+}
+
+/* Facebook */
+.facebook {
+  background: #1877f2;
+}
+.facebook:hover {
+  background: #3d8bff;
+}
+
+/* animación al aparecer */
+.social-section.hidden {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all .9s ease;
+}
+
+.social-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}

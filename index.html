@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>decorArte — Decoración y diseño de eventos</title>
+  <meta name="description" content="decorArte: decoración, centros de mesa y arreglos especiales para bodas, cumpleaños y eventos corporativos.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Decor Arte</a>
+        <input id="nav-toggle" class="nav-checkbox" type="checkbox" aria-hidden="true">
+        <label class="nav-toggle" for="nav-toggle" aria-label="Abrir menú">☰</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="1/decoraciones.html">Decoraciones</a></li>
+        <li><a href="2/mesa.html">Centros de Mesa</a></li>
+        <li><a href="3/especiales.html">Arreglos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Creando ambientes memorables</h1>
+      <p class="lead">Decoración personalizada para bodas, cumpleaños, bautizos y eventos empresariales. Diseño, montaje y asesoría completa.</p>
+      <a href="1/decoraciones.html" class="btn">Ver servicios</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+      <h2>Sobre nosotros</h2>
+      <p>decorAlte es un equipo de diseñadoras y montajistas con más de 6 años creando espacios únicos. Nos especializamos en flores, iluminación ambiental, arcos y decoración temática. Trabajamos con presupuestos accesibles y paquetes a medida.</p>
+    </section>
+
+    <section class="cards" aria-label="Servicios destacados">
+
+      <article class="card">
+        <img src="fts-vds/1.jpg" alt="Decoración de salón para boda">
+        <div class="info">
+          <h3>Decoración de Eventos</h3>
+          <p>Montaje integral para bodas, quince años, aniversarios y eventos corporativos. Propuestas temáticas, ambientación con telas, iluminación y mobiliario.</p>
+          <a href="1/decoraciones.html" class="btn">Más detalles</a>
+        </div>
+      </article>
+
+      <article class="card reverse">
+        <img src="fts-vds/2.jpg" alt="Centros de mesa elegantes">
+        <div class="info">
+          <h3>Centros de Mesa</h3>
+          <p>Diseños florales y decorativos para mesas principales e invitados. Variedad de estilos: rústico, vintage, moderno y minimalista.</p>
+          <a href="2/mesa.html" class="btn">Ver opciones</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="fts-vds/3.jpg" alt="Arreglos especiales con luces y flores">
+        <div class="info">
+          <h3>Arreglos Especiales</h3>
+          <p>Arcos, estructuras florales, guirnaldas y piezas grandes para crear puntos focales en tu evento.</p>
+          <a href="3/especiales.html" class="btn">Cotizar</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Redes y contacto -->
+    <section id="contacto" class="social-section hidden">
+  <h2 class="social-title">Encuentra nuestras redes y contáctanos</h2>
+  <p class="social-text">
+    siguenos y ve nuestros trabajos ,pregunta por servicios extra o cotizaciones 
+  </p>
+
+  <div class="social-buttons">
+    <a href="https://wa.me/523324972888" target="_blank" class="social-btn whatsapp">
+      WhatsApp
+    </a>
+
+    <a href="https://www.tiktok.com/@decorarte75" target="_blank" class="social-btn tiktok">
+      TikTok
+    </a>
+
+    <a href="https://facebook.com/DecorArte" target="_blank" class="social-btn facebook">
+      Facebook
+    </a>
+
+  </div>
+</section>
+    
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="year">2025</span> decorAlte — Diseño y decoración. Todos los derechos reservados.</p>
+      <p>Dirección: Ciudad — Servicio en toda la zona</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
